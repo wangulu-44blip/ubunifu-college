@@ -1,0 +1,165 @@
+body{
+     padding: 0%;
+     margin: 0%;
+    box-sizing: border-box;
+
+}
+
+.page1{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
+
+.logo{
+    height: 50px;
+    padding: 10px;
+    display: flex;
+    margin-right:10px ;
+}
+
+
+
+
+
+
+.nervebar{
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 10vh;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0% 20px;
+}
+
+.list{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    gap: 50px;
+    justify-content: space-evenly;
+
+
+    
+}
+
+.list li{
+    list-style: none;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    
+    
+}
+
+.button{
+    height: 60%;
+    width: 80%;
+    background-color: wheat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 40px;
+    font-size: 20px;
+}
+
+
+
+.left{
+    font-size: 20px;
+    font-weight: 200px;
+    width: 50%;
+    height: 100%;
+    background-color: red;
+}
+
+.left h6{
+    font-size: 50px;
+    font-weight: 700;
+    
+}
+
+.f22{
+display: flex;
+align-items: center;
+gap: 20px;
+background:none;
+padding: 30px;
+}
+
+.h5{
+    font-size: 32px;
+    font-weight: 700;
+}
+
+
+.icon-circle{
+    width: 80px;
+    height: 80px;
+    background-color: red;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    justify-content: center;
+}
+.arrow{
+    width: 20px;
+    height: 20px;
+    border-top: 3px solid;
+}
+
+
+.right{
+    height: 100%;
+    width: 50%;
+    background: url(/images/image\ 40.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+    
+
+.beef{
+    height: 50%;
+    width: 60%;
+    background-color: white;
+}
+
+.beef1 h3{
+    background: url(/images/pexels-robshumski-1903702\ \(1\).jpg);
+    background-size: cover;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+
+.page2{
+    height: 50%;
+    width: 100%;
+    background-color: white;
+    margin-bottom: -60px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+.logo2{
+    
+  height: 50px;
+    padding: 10px;
+    display: flex;
+    margin-right:10px ;
+    justify-content: space-evenly;
+
+
+
+}
